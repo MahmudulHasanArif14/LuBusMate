@@ -29,7 +29,7 @@ LU Bus Mate is a Flutter-based mobile application designed to provide students a
 1. **Clone the Repository:**
 
    ```bash
-   git clone https://github.com/yourusername/lu_bus_mate.git
+   git clone [https://github.com/yourusername/lu_bus_mate.git](https://github.com/MahmudulHasanArif14/LuBusMate)
    cd lu_bus_mate
    ```
 
